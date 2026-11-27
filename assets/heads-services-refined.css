@@ -186,7 +186,8 @@
 @media (max-width: 1100px) {
   .heads-reviewed .hs-services-list,
   .heads-reviewed .hg-case-grid--four,
-  .heads-reviewed .hg-case-grid--five {
+  .heads-reviewed .hg-case-grid--five,
+  .heads-reviewed .hg-case-grid--six {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .heads-reviewed .hg-case-grid--five .hg-case:nth-child(n) {
