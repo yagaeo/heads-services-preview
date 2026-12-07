@@ -1,0 +1,6 @@
+.packing-matrix th[scope="row"] {
+  background: inherit;
+  color: var(--navy);
+}
+
+.article-intro .packing-matrix { margin-bottom: 0; }
