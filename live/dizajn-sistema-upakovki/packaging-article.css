@@ -62,7 +62,7 @@
   margin: -4px 0 20px;
 }
 
-.packaging-article .quote-credit a[href] {
+.packaging-article .figure-link a[href] {
   color: var(--secondary-orange);
   text-decoration: underline;
   text-decoration-color: currentColor;
