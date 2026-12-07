@@ -27,11 +27,84 @@
 .heads-industry .hg-cases .hg-link { margin: auto 0 0; padding-top: 13px; }
 
 .industry-stages { margin: 0; padding: 0; list-style: none; }
-.industry-related ul { margin: 0; padding-inline-start: 1.15em; }
-.industry-related li + li { margin-top: .45em; }
+.heads-industry :is(.industry-faq, .industry-related, .industry-reading) h2 { color: var(--hg-orange); }
+.industry-related { border-top: 1px solid var(--hg-line); padding-top: 26px; }
+.industry-related .hs-services-list {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  column-gap: clamp(16px, 3.8vw, 48px);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.heads-geo.heads-industry .hs-services-list a[href] {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  height: 100%;
+  min-height: 58px;
+  padding: 8px 3px 8px 0;
+  border-bottom: 1px solid var(--hg-line);
+  color: var(--hg-blue);
+  font: 800 18px/1.25 "TT Fors", Arial, sans-serif;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+.heads-industry .hs-services-list a::after {
+  content: "";
+  flex: 0 0 8px;
+  width: 8px;
+  height: 8px;
+  border-top: 2px solid var(--hg-orange);
+  border-right: 2px solid var(--hg-orange);
+  transform: rotate(45deg);
+}
+.heads-geo.heads-industry .hs-services-list a:is(:hover, :focus-visible) { color: #ad390a; }
+
+.industry-reading { margin-top: clamp(38px, 4vw, 64px); }
+.industry-article-grid {
+  display: grid;
+  max-width: 860px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(24px, 3vw, 40px);
+}
+.heads-industry .industry-article > a {
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  align-items: flex-start;
+  color: var(--hg-ink);
+}
+.heads-geo.heads-industry .industry-article > a:is(:hover, :focus-visible) { text-decoration: none; }
+.industry-article img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: var(--hg-paper); }
+.heads-industry .industry-article h3 { margin: 16px 0 10px; line-height: 1.3; }
+.industry-article > a:is(:hover, :focus-visible) h3 { text-decoration: underline; text-underline-offset: 3px; }
+.industry-article p { margin-bottom: 18px; }
+.industry-article-more {
+  margin-top: auto;
+  padding: 8px 11px;
+  background: var(--hg-orange);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+.industry-article > a:is(:hover, :focus-visible) .industry-article-more { background: var(--hg-blue); }
+
 .industry-contact { padding: clamp(22px, 3.8vw, 46px); background: var(--hg-paper); border: 0; border-inline-start: 4px solid var(--hg-orange); }
+
+@media (max-width: 1100px) {
+  .industry-related .hs-services-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 
 @media (max-width: 767px) {
   .heads-industry { --hg-heading-size: 23px; --hg-h1-height: 1.16; --hg-h2-height: 1.26; }
   .heads-industry .hg-case + .hg-case { margin-top: 16px; }
+}
+
+@media (max-width: 540px) {
+  .industry-related .hs-services-list,
+  .industry-article-grid { grid-template-columns: minmax(0, 1fr); }
+  .heads-geo.heads-industry .hs-services-list a[href] { min-height: 52px; }
 }
