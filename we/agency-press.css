@@ -31,15 +31,13 @@
 }
 
 .agency-press__list > li {
-  border-top: 1px solid var(--press-rule);
   margin: 0;
 }
 
 .agency-press .agency-press__item {
   display: grid;
-  position: relative;
   gap: 5px;
-  padding: 15px 29px 16px 0;
+  padding: 15px 0 16px;
   color: var(--press-ink);
   text-decoration: none;
 }
@@ -73,40 +71,6 @@
 .agency-press__next-link > span {
   color: var(--press-arrow);
   font: normal 20px/1 sans-serif;
-}
-
-.agency-press__arrow {
-  position: absolute;
-  top: 50%;
-  right: 4px;
-  width: 13px;
-  height: 13px;
-  color: var(--press-arrow);
-  transform: translateY(-50%);
-}
-
-.agency-press__arrow::before,
-.agency-press__arrow::after {
-  content: '';
-  position: absolute;
-}
-
-.agency-press__arrow::before {
-  top: 0;
-  right: 0;
-  width: 8px;
-  height: 8px;
-  border-top: 2px solid currentColor;
-  border-right: 2px solid currentColor;
-}
-
-.agency-press__arrow::after {
-  top: 5.5px;
-  right: -1px;
-  width: 15px;
-  height: 2px;
-  background: currentColor;
-  transform: rotate(-45deg);
 }
 
 .agency-press__next {
