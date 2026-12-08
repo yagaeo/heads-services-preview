@@ -1,6 +1,6 @@
 .heads-press-page {
   --press-ink: #002b49;
-  --press-accent: #bb3c12;
+  --press-accent: var(--press-orange);
   --press-orange: #ff5100;
   --press-muted: #4c6170;
   --press-rule: #dce3e7;
@@ -61,7 +61,7 @@
   display: block;
   width: fit-content;
   margin-top: 5px;
-  color: #ffb59e;
+  color: var(--press-accent);
   text-decoration: underline;
   text-underline-offset: 0.19em;
 }

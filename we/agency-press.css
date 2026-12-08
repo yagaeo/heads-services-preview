@@ -1,8 +1,7 @@
 .agency-press {
   --press-ink: #002b49;
   --press-muted: #4c6170;
-  --press-accent: #bb3c12;
-  --press-arrow: #ff5100;
+  --press-accent: #ff5100;
   --press-rule: #dce3e7;
   --press-columns: minmax(0, 1.25fr) minmax(0, 1fr) minmax(0, 1fr);
   --press-gap: clamp(24px, 3.2vw, 48px);
@@ -73,7 +72,7 @@
 }
 
 .agency-press__next-arrow {
-  color: var(--press-arrow);
+  color: var(--press-accent);
   font: normal 20px/1 sans-serif;
 }
 
