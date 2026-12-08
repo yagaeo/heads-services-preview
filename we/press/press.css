@@ -7,6 +7,8 @@
   --press-max: 1480px;
   --press-gutter: clamp(25px, 4vw, 60px);
   --press-row: minmax(155px, 0.26fr) minmax(0, 1fr);
+  --press-heading-size: 30px;
+  --press-subheading-size: 21px;
 }
 
 .heads-press-page #main {
@@ -31,22 +33,22 @@
 .heads-press-page .press-hero {
   background: var(--press-ink);
   color: #fff;
-  padding-block: clamp(35px, 5.2vw, 77px);
+  padding-block: clamp(32px, 4.5vw, 64px);
 }
 
 .heads-press-page .press-hero h1 {
-  margin: 0 0 16px;
-  color: #fff;
-  font: normal clamp(33px, 4.25vw, 69px)/1.07 'TT Fors Extrabold', sans-serif;
-  letter-spacing: -0.02em;
-  text-transform: none;
+  margin: 0 0 14px;
+  color: var(--press-orange);
+  font: normal var(--press-heading-size)/1.1 'TT Fors Extrabold', sans-serif;
+  letter-spacing: normal;
+  text-transform: uppercase;
 }
 
 .heads-press-page .press-hero p {
   max-width: 760px;
   margin: 0;
   color: #fff;
-  font: normal clamp(17px, 1.55vw, 23px)/1.45 'TT Fors Regular', sans-serif;
+  font: normal clamp(16px, 1.4vw, 20px)/1.45 'TT Fors Regular', sans-serif;
 }
 
 .heads-press-page .press-hero .press-hero__history {
@@ -56,6 +58,9 @@
 }
 
 .heads-press-page .press-hero a {
+  display: block;
+  width: fit-content;
+  margin-top: 5px;
   color: #ffb59e;
   text-decoration: underline;
   text-underline-offset: 0.19em;
@@ -114,10 +119,27 @@
 
 .heads-press-page .press-section h2 {
   margin: 0;
-  color: var(--press-ink);
-  font: normal clamp(26px, 3.15vw, 47px)/1.12 'TT Fors Extrabold', sans-serif;
-  letter-spacing: -0.016em;
-  text-transform: none;
+  color: var(--press-orange);
+  font: normal var(--press-heading-size)/1.12 'TT Fors Extrabold', sans-serif;
+  letter-spacing: normal;
+  text-transform: uppercase;
+}
+
+.heads-press-page .press-rating-articles {
+  margin-top: clamp(30px, 4vw, 53px);
+  scroll-margin-top: 126px;
+}
+
+.heads-press-page :is(.press-rating-articles, .press-year) h3 {
+  margin: 0 0 10px;
+  color: var(--press-accent);
+  font: normal var(--press-subheading-size)/1.22 'TT Fors Extrabold', sans-serif;
+  text-transform: uppercase;
+}
+
+.heads-press-page .press-rating-articles .press-section__intro {
+  margin-top: 0;
+  max-width: 760px;
 }
 
 .heads-press-page .press-section__head p,
@@ -180,7 +202,7 @@
 .heads-press-page :is(.press-entry__title, .press-award h3) {
   margin: 0 0 4px;
   color: var(--press-ink);
-  font: normal clamp(19px, 1.8vw, 25px)/1.26 'TT Fors Bold', sans-serif;
+  font: normal clamp(17px, 1.65vw, 21px)/1.26 'TT Fors Bold', sans-serif;
   text-transform: none;
 }
 
@@ -261,12 +283,6 @@
   scroll-margin-top: 126px;
 }
 
-.heads-press-page .press-year h3 {
-  margin: 0 0 9px;
-  color: var(--press-ink);
-  font: normal 22px/1.2 'TT Fors Extrabold', sans-serif;
-}
-
 .heads-press-page .press-body a:focus-visible,
 .heads-press-page .press-hero a:focus-visible {
   outline: 2px solid var(--press-orange);
@@ -279,8 +295,22 @@
   }
 }
 
+@media (max-width: 959px) {
+  .heads-press-page {
+    --press-heading-size: 21px;
+  }
+}
+
+@media (max-width: 767px) {
+  .heads-press-page {
+    --press-heading-size: 19px;
+    --press-subheading-size: 17px;
+  }
+}
+
 @media (max-width: 700px) {
   .heads-press-page .press-section,
+  .heads-press-page .press-rating-articles,
   .heads-press-page .press-year {
     scroll-margin-top: 86px;
   }
