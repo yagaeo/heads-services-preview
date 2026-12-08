@@ -68,6 +68,10 @@
   color: var(--press-accent);
 }
 
+.agency-press .agency-press__item:is(:hover, :focus-visible) .agency-press__place {
+  color: var(--press-ink);
+}
+
 .agency-press__next-link > span {
   color: var(--press-arrow);
   font: normal 20px/1 sans-serif;
