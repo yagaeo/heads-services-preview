@@ -1,13 +1,5 @@
 /* Font files used by the original page, served same-origin on the preview. */
 @font-face {
-  font-family: 'Heads Breadcrumbs';
-  src: url('../assets/fonts/tt_fors_bold-webfont.woff2') format('woff2');
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-}
-
-@font-face {
   font-family: 'vc_openiconic';
   src: url('fonts/vc-openiconic.woff') format('woff');
   font-style: normal;
