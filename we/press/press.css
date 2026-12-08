@@ -157,7 +157,7 @@
 .heads-press-page .press-related,
 .heads-press-page .press-award__links a {
   color: var(--press-accent);
-  font: normal 15px/1.35 'TT Fors Bold', sans-serif;
+  font: normal 16px/1.45 'TT Fors Regular', sans-serif;
   text-decoration: underline;
   text-underline-offset: 0.2em;
 }
@@ -208,6 +208,7 @@
 
 .heads-press-page .press-entry__title a {
   color: inherit;
+  font-family: 'TT Fors Medium', sans-serif;
   text-decoration: none;
 }
 
@@ -291,7 +292,7 @@
 
 .heads-press-page .press-archive-link a {
   color: var(--press-accent);
-  font: normal 16px/1.35 'TT Fors Bold', sans-serif;
+  font: normal 16px/1.45 'TT Fors Regular', sans-serif;
   text-decoration: underline;
   text-underline-offset: 0.22em;
 }
