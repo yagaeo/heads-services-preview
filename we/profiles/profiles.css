@@ -1,0 +1,75 @@
+.heads-profiles .profiles-section {
+  margin-top: clamp(36px, 4vw, 58px);
+}
+
+.heads-profiles .profiles-section .press-section__head {
+  margin-bottom: 15px;
+}
+
+.heads-profiles .profiles-address {
+  margin-top: 0;
+}
+
+.heads-profiles .profiles-address a {
+  color: var(--press-accent);
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.heads-profiles .profiles-address a:hover {
+  color: var(--press-ink);
+}
+
+.heads-profiles .profile-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: clamp(26px, 5vw, 72px);
+  margin: 0;
+  padding: 3px 0 0;
+  border-top: 1px solid var(--press-rule);
+  list-style: none;
+}
+
+.heads-profiles .profile-grid > li {
+  min-width: 0;
+  margin: 0;
+}
+
+.heads-profiles .profile-link {
+  display: grid;
+  align-content: start;
+  gap: 2px;
+  height: 100%;
+  padding: 12px 0 14px;
+  color: var(--press-ink);
+  overflow-wrap: anywhere;
+  text-decoration: none;
+}
+
+.heads-profiles .profile-name {
+  font: normal 18px/1.35 'TT Fors Medium', sans-serif;
+  text-decoration: underline;
+  text-decoration-color: var(--press-rule);
+  text-underline-offset: 0.19em;
+}
+
+.heads-profiles .profile-note {
+  max-width: 51ch;
+  color: var(--press-muted);
+  font: normal 16px/1.5 'TT Fors Regular', sans-serif;
+}
+
+.heads-profiles .profile-link:is(:hover, :focus-visible) .profile-name {
+  color: var(--press-accent);
+  text-decoration-color: currentColor;
+}
+
+@media (max-width: 700px) {
+  .heads-profiles .profile-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .heads-profiles .profile-name {
+    font-size: 17px;
+  }
+}
