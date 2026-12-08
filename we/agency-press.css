@@ -111,3 +111,13 @@
     grid-column: auto;
   }
 }
+
+.agency-press a.agency-press__next-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.agency-press a.agency-press__next-link:focus-visible {
+  outline: 2px solid var(--press-accent);
+  outline-offset: 3px;
+}
