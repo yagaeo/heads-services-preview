@@ -283,6 +283,23 @@
   scroll-margin-top: 126px;
 }
 
+.heads-press-page .press-archive-link {
+  margin: 28px 0 0;
+  padding-top: 18px;
+  border-top: 1px solid var(--press-rule);
+}
+
+.heads-press-page .press-archive-link a {
+  color: var(--press-accent);
+  font: normal 16px/1.35 'TT Fors Bold', sans-serif;
+  text-decoration: underline;
+  text-underline-offset: 0.22em;
+}
+
+.heads-press-page .press-archive-link a:hover {
+  color: var(--press-ink);
+}
+
 .heads-press-page .press-body a:focus-visible,
 .heads-press-page .press-hero a:focus-visible {
   outline: 2px solid var(--press-orange);
