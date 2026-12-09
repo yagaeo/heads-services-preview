@@ -30,7 +30,7 @@
 .heads-industry .hg-cases .hg-link { margin: auto 0 0; padding-top: 13px; }
 
 .industry-archive-cases { margin-top: 24px; }
-.industry-archive-cases .hg-case-grid { margin-bottom: 24px; gap: 24px 5px; }
+.industry-archive-cases .hg-case-grid { margin-bottom: 24px; gap: 24px 10px; }
 .industry-archive-cases .hg-case > a { color: var(--hg-blue); text-decoration: none; }
 .industry-archive-cases .hg-case p { margin-top: 6px; }
 .industry-archive-controls { display: flex; justify-content: flex-end; }
