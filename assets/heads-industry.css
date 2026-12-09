@@ -19,6 +19,8 @@
 .heads-industry .hg-hero-media { border: 1px solid var(--hg-line); background: var(--hg-paper); }
 .heads-industry .hg-hero-media figcaption { margin: 0; padding: 12px 17px; }
 
+.heads-industry .hg-nav { --hg-link-color: var(--hg-orange); }
+
 .heads-industry .hg-cases { --hg-link-color: #fff; }
 .heads-geo.heads-industry .hg-cases a[href].hg-link { text-decoration: underline; }
 .heads-industry .hg-case { display: flex; flex-direction: column; }
@@ -92,15 +94,19 @@
 }
 .industry-article > a:is(:hover, :focus-visible) .industry-article-more { background: var(--hg-blue); }
 
-.industry-contact { padding: clamp(22px, 3.8vw, 46px); background: var(--hg-paper); border: 0; border-inline-start: 4px solid var(--hg-orange); }
+.industry-contact { padding: clamp(22px, 3.8vw, 46px); border: 0; border-inline-start: 4px solid var(--hg-orange); }
 
 @media (max-width: 1100px) {
   .industry-related .hs-services-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
+@media (max-width: 1050px) {
+  .heads-industry .hg-case-grid { grid-template-columns: minmax(0, 1fr); }
+  .heads-industry .hg-case + .hg-case { margin-top: 16px; }
+}
+
 @media (max-width: 767px) {
   .heads-industry { --hg-heading-size: 23px; --hg-h1-height: 1.16; --hg-h2-height: 1.26; }
-  .heads-industry .hg-case + .hg-case { margin-top: 16px; }
 }
 
 @media (max-width: 540px) {
