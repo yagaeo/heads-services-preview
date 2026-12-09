@@ -100,6 +100,10 @@
   .industry-related .hs-services-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
+@media (min-width: 1051px) and (max-width: 1160px), (max-width: 400px) {
+  .heads-industry .hg-cases .hg-link { font-size: 14px; }
+}
+
 @media (max-width: 1050px) {
   .heads-industry .hg-case-grid { grid-template-columns: minmax(0, 1fr); }
   .heads-industry .hg-case + .hg-case { margin-top: 16px; }
