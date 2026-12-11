@@ -68,6 +68,10 @@
   text-decoration-color: currentColor;
 }
 
+.packaging-article article .article-figure > img:only-child {
+  grid-column: 1 / -1;
+}
+
 .packaging-article article .article-figure--pair { display: block; }
 
 .figure-visuals {
