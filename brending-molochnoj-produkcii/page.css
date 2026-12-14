@@ -1,0 +1,5 @@
+@media (min-width: 1051px) {
+  .heads-industry .hg-cases .hg-link {
+    min-block-size: calc(2lh + 13px);
+  }
+}
