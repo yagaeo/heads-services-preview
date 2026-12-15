@@ -1,21 +1,10 @@
-const archive = document.querySelector('[data-case-archive]');
-const rows = archive.querySelectorAll('template');
-const projects = archive.querySelector('#stm-archive-projects');
-const button = archive.querySelector('button');
-let nextRow = 0;
-
-if (rows.length) {
-  archive.querySelector('[data-case-archive-fallback]').hidden = true;
-  button.hidden = false;
-
-  button.addEventListener('click', () => {
-    const row = rows[nextRow].content.cloneNode(true);
-    const firstCase = row.querySelector('a');
-    projects.append(row);
-    nextRow += 1;
-
-    button.disabled = nextRow === rows.length;
-    button.hidden = button.disabled;
-    firstCase.focus();
-  });
-}
+// Older copies of the page still request this script.
+(() => {
+  const archive = document.querySelector('[data-case-archive]');
+  const link = archive?.querySelector('[data-case-archive-fallback]');
+  if (!link) return;
+  link.href = 'https://wellhead.ru/projects/?swoof=1&product_cat=private-labels';
+  link.textContent = 'Показать ещё';
+  link.hidden = false;
+  archive.querySelector('button')?.remove();
+})();
