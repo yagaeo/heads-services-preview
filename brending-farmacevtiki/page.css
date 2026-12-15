@@ -1,0 +1,13 @@
+@media (min-width: 768px) {
+  .heads-industry .hg-cases .pharma-main-cases {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .heads-industry .hg-cases .pharma-main-cases .hg-case {
+    margin-top: 0;
+  }
+}
+
+.heads-industry .hg-hero-media img {
+  object-fit: contain;
+}
