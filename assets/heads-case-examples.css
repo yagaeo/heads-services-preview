@@ -1,0 +1,45 @@
+.hg-examples > a, .hg-example-copy { display: grid; }
+.hg-examples > a img, .hg-examples .hg-example-copy p {
+  grid-area: 1 / 1;
+  visibility: hidden;
+  margin: 0;
+}
+.hg-examples > a img { aspect-ratio: 16 / 9; }
+.hg-examples:not(:has(.hg-options input:checked)) :is(img, .hg-example-copy p):first-child,
+.hg-examples:has(input[value="1"]:checked) :is(img, .hg-example-copy p):first-child,
+.hg-examples:has(input[value="2"]:checked) :is(img, .hg-example-copy p):nth-child(2),
+.hg-examples:has(input[value="3"]:checked) :is(img, .hg-example-copy p):nth-child(3) {
+  visibility: visible;
+}
+.hg-examples .hg-options { display: none; }
+@supports selector(:has(input:checked)) {
+  .hg-examples .hg-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 14px;
+    margin: -4px 0 5px;
+  }
+}
+.hg-options label {
+  position: relative;
+  font: 600 14px/1.3 "TT Fors", Arial, sans-serif;
+  color: inherit;
+  cursor: pointer;
+}
+.hg-options input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+.hg-options span { display: block; padding: 9px 0 6px; border-bottom: 2px solid transparent; }
+.hg-options input:checked + span, .hg-options label:hover span { border-color: var(--hg-orange); }
+.hg-options input:focus-visible + span { outline: 2px solid currentColor; outline-offset: 2px; }
+.hg-examples { min-width: 0; }
+@media (max-width: 360px) {
+  .hg-examples .hg-options { column-gap: 9px; }
+  .hg-examples .hg-options label { font-size: 13px; }
+}
