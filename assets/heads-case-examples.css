@@ -4,7 +4,6 @@
   visibility: hidden;
   margin: 0;
 }
-.hg-examples > a img { aspect-ratio: 16 / 9; }
 .hg-examples:not(:has(.hg-options input:checked)) :is(img, .hg-example-copy p):first-child,
 .hg-examples:has(input[value="1"]:checked) :is(img, .hg-example-copy p):first-child,
 .hg-examples:has(input[value="2"]:checked) :is(img, .hg-example-copy p):nth-child(2),
@@ -42,4 +41,10 @@
 @media (max-width: 360px) {
   .hg-examples .hg-options { column-gap: 9px; }
   .hg-examples .hg-options label { font-size: 13px; }
+}
+
+/* Сохраняем крайние упаковки, продлевая синий фон до границ карточки. */
+#case-losk > a img:first-child {
+  object-fit: contain;
+  background: url("geo-media/losk-example-1.webp") center / 100% 100% no-repeat;
 }
