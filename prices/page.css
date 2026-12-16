@@ -65,7 +65,7 @@
 .heads-prices .prices-detail-copy { font-size: 15px; line-height: 1.65; }
 .heads-prices .prices-detail-copy ul, .heads-prices .prices-detail-copy ol { margin: 10px 0 0; padding-left: 1.25em; }
 .heads-prices .prices-detail-copy li::marker { color: var(--hg-orange); }
-.heads-prices .prices-detail-project { margin: 0; }
+.heads-prices .prices-detail-project { display: block; margin: 0; padding: 0; border: 0; background: transparent; }
 .heads-prices .prices-detail-project a { display: block; color: var(--hg-blue); font-weight: 700; text-decoration: none; }
 .heads-prices .prices-detail-project a:is(:hover,:focus-visible) { color: var(--hg-orange); }
 .heads-prices .prices-detail-project img { display: block; width: 100%; height: auto; aspect-ratio: 320/185; object-fit: cover; margin-bottom: 7px; }
