@@ -1,0 +1,37 @@
+/*
+ * Heads preview — approved readable small/medium display text.
+ * TT Fors Bold/Extrabold has a visibly different Cyrillic lowercase "е".
+ * Use genuine TT Fors Medium for mixed-case UI and short subheadings;
+ * preserve ALL-CAPS headings, large headlines, the original desktop menu,
+ * and numeric prices. Keep this rule shared by every preview page.
+ */
+@font-face {
+  font-family: "Heads TT Fors Medium";
+  src: url("fonts/tt_fors_medium-webfont.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+
+body :is(
+  .prices-row h4, .prices-row h4 a,
+  .prices-detail-project a, .prices-detail-project a span,
+  .hg-nav a, .hg-link, .hg-button, .hg-faq summary,
+  .hg-service summary, .hg-service summary span, .hg-stage .hg-step,
+  .hs-services-list a, .hg-options label span,
+  .heads-breadcrumbs a, .heads-breadcrumbs span,
+  .heads-site-breadcrumbs a, .heads-site-breadcrumbs span,
+  .article-layout article h3, .article-layout article h3 a,
+  .article-layout article strong, .article-layout article b,
+  .article-layout article th,
+  .author-mini strong, .article-cta a, .toc-mobile summary,
+  .agency-press__group h3, .agency-press__next-label,
+  .agency-press__title, .agency-press__place,
+  .press-sections a, .press-entry__source, .press-entry__title,
+  .press-award h3, .press-rating__place, .press-rating__title,
+  .mobile-menu summary, .mobile-menu summary span, .footer-grid h2
+) {
+  font-family: "Heads TT Fors Medium", "TT Fors", Arial, sans-serif !important;
+  font-weight: 500 !important;
+  font-synthesis: none;
+}

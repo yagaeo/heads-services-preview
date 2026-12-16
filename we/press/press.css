@@ -1,3 +1,4 @@
+@import url("../../assets/heads-typography.css?v=20261216-medium");
 .heads-press-page {
   --press-ink: #002b49;
   --press-accent: var(--press-orange);
