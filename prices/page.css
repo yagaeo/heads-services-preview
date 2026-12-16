@@ -2,6 +2,8 @@
    cards use the same common styles as the other Heads service pages. */
 .heads-prices .prices-hero { grid-template-columns: minmax(0, 1fr) minmax(0, .87fr); }
 .heads-prices .hg-hero-copy { align-self: center; }
+/* Match the live service pages: navy H1/H3, orange H2. */
+.heads-prices h1 { color: var(--hg-blue); }
 .heads-prices .prices-hero-rates {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -35,7 +37,7 @@
 .heads-prices .prices-hero-rate:is(:hover, :focus-visible) { background: rgb(255 255 255 / 8%); color: #fff; }
 .heads-prices .prices-group + .prices-group { margin-top: 34px; }
 .heads-prices .prices-group h3 {
-  color: var(--hg-orange);
+  color: var(--hg-blue);
   font-weight: 700;
   padding-bottom: 10px;
 }
