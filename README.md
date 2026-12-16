@@ -9,6 +9,7 @@
 | Формирование портфеля брендов | [Формирование портфеля брендов](https://yagaeo.github.io/heads-services-preview/formirovanie-portfelja-brendov/) |
 | Агентство | [Мы](https://yagaeo.github.io/heads-services-preview/we/) |
 | Дизайн упаковки | [Дизайн упаковки](https://yagaeo.github.io/heads-services-preview/dizajn-upakovki/) |
+| Цены и условия | [Цены и условия](https://yagaeo.github.io/heads-services-preview/prices/) |
 
 HTML, стили, шрифт TT Fors и основные иллюстрации сохранены в репозитории. Часть дополнительных изображений подключена с wellhead.ru. Формы работают локально, страницы помечены `noindex`.
 

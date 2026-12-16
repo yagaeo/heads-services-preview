@@ -1,0 +1,114 @@
+/* Only the price preview's layout. Typography, header, footer, FAQ and case
+   cards use the same common styles as the other Heads service pages. */
+.heads-prices .prices-hero { grid-template-columns: minmax(0, 1fr) minmax(0, .87fr); }
+.heads-prices .hg-hero-copy { align-self: center; }
+.heads-prices .prices-hero-rates {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  background: var(--hg-blue);
+  color: #fff;
+  padding: clamp(14px, 2.5vw, 32px);
+  gap: 1px;
+}
+.heads-prices .prices-hero-rate {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  min-height: 124px;
+  padding: 18px 12px 18px 14px;
+  border-bottom: 1px solid rgb(255 255 255 / 28%);
+  position: relative;
+  color: white;
+  text-decoration: none;
+  gap: 8px;
+}
+.heads-prices .prices-hero-rate:nth-child(odd) { border-right: 1px solid rgb(255 255 255 / 28%); }
+.heads-prices .prices-hero-rate:nth-child(n+3) { border-bottom-color: transparent; }
+.heads-prices .prices-hero-rate span:first-child { font-size: 15px; font-weight: 500; }
+.heads-prices .prices-hero-rate strong {
+  font-size: clamp(19px, 2.1vw, 25px);
+  font-weight: 800;
+  line-height: 1.16;
+  white-space: nowrap;
+}
+.heads-prices .prices-arrow {
+  display: inline-block;
+  flex: 0 0 8px;
+  width: 8px;
+  height: 8px;
+  border-top: 2px solid var(--hg-orange);
+  border-right: 2px solid var(--hg-orange);
+  transform: rotate(45deg);
+}
+.heads-prices .prices-hero-rate .prices-arrow { margin-top: 5px; }
+.heads-prices .prices-hero-rate:is(:hover, :focus-visible) { background: rgb(255 255 255 / 8%); color: #fff; }
+.heads-prices .prices-group + .prices-group { margin-top: 34px; }
+.heads-prices .prices-group h3 {
+  color: var(--hg-orange);
+  font-weight: 700;
+  padding-bottom: 10px;
+}
+.heads-prices .prices-row {
+  display: grid;
+  grid-template-columns: minmax(145px, .82fr) minmax(0, 1.34fr) minmax(140px, .62fr) auto;
+  gap: clamp(12px, 2vw, 24px);
+  align-items: center;
+  padding: 19px 0;
+  border-top: 1px solid var(--hg-line);
+}
+.heads-prices .prices-row:last-child { border-bottom: 1px solid var(--hg-line); }
+.heads-prices .prices-row h4 { margin: 0; color: var(--hg-blue); font-weight: 700; font-size: 18px; line-height: 1.25; }
+.heads-prices .prices-row-desc { font-size: 15px; line-height: 1.5; color: var(--hg-muted); }
+.heads-prices .prices-row-sum { color: var(--hg-blue); font-weight: 500; font-size: 16px; white-space: nowrap; text-align: right; }
+.heads-prices .prices-row-sum strong { font-size: 20px; font-weight: 800; }
+.heads-prices .prices-row a.hg-link { display: flex; align-items: center; gap: 10px; white-space: nowrap; color: var(--hg-blue); font-size: 14px; }
+.heads-prices .prices-row a.hg-link:is(:hover, :focus-visible) { color: var(--hg-orange); }
+.heads-prices .prices-factors { min-width: 0; }
+.heads-prices .prices-scenarios { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 32px; }
+.heads-prices .prices-scenario, .heads-prices .prices-factor { border-top: 1px solid var(--hg-line); padding: 22px 0; }
+.heads-prices .prices-scenario h3, .heads-prices .prices-factor h3, .heads-prices .prices-conditions h3 { font-weight: 700; font-size: 19px; line-height: 1.3; }
+.heads-prices :is(.prices-scenario, .prices-factor, .prices-conditions) p { margin-top: 10px; }
+.heads-prices .prices-project-note { display: flex; gap: 24px; align-items: center; justify-content: space-between; background: var(--hg-paper); border-inline-start: 4px solid var(--hg-orange); padding: 22px; }
+.heads-prices .prices-project-note p { max-width: 680px; }
+.heads-prices .prices-project-note .hg-button { flex-shrink: 0; }
+.heads-prices .prices-factors { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 28px; }
+.heads-prices .hg-cases .hg-case-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.heads-prices .hg-cases .hg-case + .hg-case { margin-top: 0; }
+.heads-prices .hg-case img { aspect-ratio: 16/9; width: 100%; object-fit: cover; }
+.heads-prices .hg-cases .hg-case-type { margin-bottom: 5px; }
+.heads-prices .prices-conditions { margin: 0; padding: 0; list-style: none; display: grid; gap: 0 30px; grid-template-columns: repeat(3, minmax(0,1fr)); }
+.heads-prices .prices-conditions li { border-top: 1px solid var(--hg-line); padding: 20px 0; display: grid; grid-template-columns: auto 1fr; gap: 12px; }
+.heads-prices .prices-step-number { color: var(--hg-orange); font-size: 25px; font-weight: 800; line-height: 1.2; }
+.heads-prices .prices-tender { margin-top: 24px; padding: 24px 28px; }
+.heads-prices .prices-tender p { margin-top: 10px; }
+.heads-prices .prices-contact-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 18px; }
+.heads-prices .prices-contact-actions .hg-link { color: var(--hg-blue); }
+@media (max-width: 940px) {
+  .heads-prices .prices-row { grid-template-columns: minmax(0, 1fr) auto; gap: 8px 18px; }
+  .heads-prices .prices-row h4 { grid-column: 1; grid-row: 1; }
+  .heads-prices .prices-row-desc { grid-column: 1; grid-row: 2; }
+  .heads-prices .prices-row-sum { grid-column: 2; grid-row: 1; }
+  .heads-prices .prices-row .hg-link { grid-column: 2; grid-row: 2; align-self: start; justify-self: end; }
+  .heads-prices .prices-factors, .heads-prices .prices-conditions { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .heads-prices .prices-project-note { align-items: flex-start; flex-direction: column; }
+}
+@media (max-width: 767px) {
+  .heads-prices .prices-hero { grid-template-columns: minmax(0, 1fr); gap: 23px; }
+  .heads-prices .prices-hero-rate { min-height: 110px; padding: 10px 12px; }
+  .heads-prices .prices-hero-rate strong { font-size: clamp(18px, 4.7vw, 24px); }
+  .heads-prices .prices-scenarios, .heads-prices .prices-factors, .heads-prices .prices-conditions, .heads-prices .hg-cases .hg-case-grid { grid-template-columns: minmax(0,1fr); }
+  .heads-prices .hg-cases .hg-case + .hg-case { margin-top: 12px; }
+  .heads-prices .prices-row h4 { font-size: 16px; }
+  .heads-prices .prices-row-sum { font-size: 14px; }
+  .heads-prices .prices-row-sum strong { font-size: 18px; }
+}
+@media (max-width: 420px) {
+  .heads-prices .prices-hero-rates { padding: 10px; }
+  .heads-prices .prices-hero-rate { padding: 10px 7px; }
+  .heads-prices .prices-hero-rate span:first-child { font-size: 13px; }
+  .heads-prices .prices-hero-rate strong { font-size: clamp(15px,4.7vw,20px); }
+  .heads-prices .prices-row { grid-template-columns: minmax(0, 1fr) auto; }
+  .heads-prices .prices-row-desc { grid-column: 1/-1; grid-row: 2; }
+  .heads-prices .prices-row .hg-link { grid-column: 1/-1; grid-row: 3; justify-self: start; }
+}
