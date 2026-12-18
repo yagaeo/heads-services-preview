@@ -48,3 +48,9 @@
   object-fit: contain;
   background: url("geo-media/losk-example-1.webp") center / 100% 100% no-repeat;
 }
+
+/* У каждой линейки «Вернель» своя страница проекта. */
+#case-vernel > a img { visibility: visible; }
+#case-vernel .hg-supreme { display: none; }
+#case-vernel:has(input[value="2"]:checked) a:not(.hg-supreme) { display: none; }
+#case-vernel:has(input[value="2"]:checked) a.hg-supreme { display: block; }
